@@ -128,7 +128,7 @@ export const LEADERSHIP_DATA: Record<string, LeadershipMember> = {
     instagram_handle: '@aryan_kumar_562',
     twitter: 'https://twitter.com/AaryanKuma21202',
     twitter_handle: '@AaryanKuma21202',
-    linkedin: 'https://linkedin.com/company/aryan-kumar',
+    linkedin: 'https://www.linkedin.com/in/aryan-kumar-206628225',
     linkedin_handle: 'aryan-kumar',
     email: 'veridionaryan@veridion.co.in',
   },
